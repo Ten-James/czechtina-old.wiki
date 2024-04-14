@@ -1,1 +1,11 @@
-Welcome to the czechtina wiki!
+# Installation
+
+For manual installation visit [[Installation]]
+
+# First Project
+
+```
+czecli init
+```
+
+
